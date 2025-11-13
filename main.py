@@ -20,6 +20,7 @@ jwt.init_app(app)
 from resources.blacklist_resource import BlacklistResource
 from resources.get_blacklist_resource import GetBlacklistResource
 
+# Registrar recursos
 api.add_resource(BlacklistResource, '/blacklist')
 api.add_resource(GetBlacklistResource, '/blacklist/<string:email>')
 

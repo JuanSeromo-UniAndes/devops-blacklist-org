@@ -2,7 +2,7 @@
 name = "devops-entrega-1"
 version = "0.1.0"
 description = ""
-authors = ["Juan Sebastian Rodriguez Moreno <js.rodriguezm12345@uniandes.edu.co>"]
+authors = ["Juan Sebastian Rodriguez Moreno <js.rodriguezm12345@uniandes.edu.co>", "David Esteban Escobar Castro <de.escobarc1@uniandes.edu.co>", "Daniel Zapata <df.zapata@uniandes.edu.co>", "Eduard Bernal <e.bernalo@uniandes.edu.co>"]
 
 [tool.poetry.dependencies]
 python = ">=3.9,<4.0"
